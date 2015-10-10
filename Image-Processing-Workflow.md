@@ -1,5 +1,6 @@
 *Step by Step Instructions to prepare Images for documentation*
 
+
 # Table of Contents
 - Types of Images
 - Image Processor
@@ -21,7 +22,7 @@ Image Processing challenges:
 - adjust contrast (curves)
 - adjust colors (Hue & Saturation)
 - quality reduce size (Gaussian Blur + Scale)
-- sharpen for final size
+- sharpen for final size (unsharp mask)
 - save as jpeg, optimize compression
 
 ## Illustrations
@@ -45,17 +46,50 @@ We use GIMP. As for why → [V²►v2-Docu►Image Processor Choices](https://gi
 | 360p |  Standard Size  |  640 x 360 |
 | 720p |     Big Size    | 1280 x 720 |
 
+# Defaults for Village Image Workflow
+## White Background
+All our Articles are using a white background. We made this choice:
+
+1. **Better Focus:** A white background delivers the most simple design. This allows for most compact delivery of the story. If we need to highlight something it will stand out more in a simple design.
+2. **Smaller File Sizes:** If you were to use a transparent background, you need an alpha channel. To make a long story short, this will take about 500% more file size. Meaning 5x longer loading times of our pages.
+3. **Faster Image Processing Workflow:** Creating images with high quality transparent background takes more time. We rather use this time to create more content for you.
 
 # Photo Workflow
+## Overview
 Process in the order below for optimum results
 
-- set black and white point (levels)
-- adjust brightness (curves)
-- adjust contrast (curves)
-- adjust colors (Hue & Saturation)
-- quality scale down (Gaussian Blur + Scale)
-- sharpen for final size (Unsharp Mask)
-- save as jpeg, optimize compression
+1. Set black and white and mid point (Levels)
+2. Adjust brightness and global contrast (Curves)
+3. Adjust colors (Hue & Saturation)
+4. Quality scale down (Gaussian Blur + Scale)
+5. Sharpen for final size (Unsharp Mask)
+6. Save as jpeg, optimize compression
+
+## Set black and white and mid point (Levels)
+- Open the Image in GIMP
+- Open Menu►Colors►Levels ...
+- Set White Point (White Triangle in Input Levels)
+   - Move the White point from outside to inside. While you do keep an eye on the image. Especially observe the highlights in the image. 
+   - Stop moving as soon as you begin to loose high light detail. Now move carefully backwards until all high light detail is recovered. This is your white point
+-  Set Black Point (Black Triangle in Input Levels)
+   - Works exactly the same way for your black points
+- If your true white and black points needed to be corrected, your image now should already have more oomph 
+- Set Mid Point
+   - Grab the gray triangle. When moving to the left, you will make the image overall more dark. Moving to the right will make it more bright. Adjust it so your image looks natural.
+- **Tip:** GIMP only has 8 bit color depth per gun (Red, Green and Blue). This means you only can have 256 shades of one hue. If your image has fine gradients, you will be able to see an artifact called color banding. they look like stair steps. When adjusting Levels, you will reduce the available shades even further. Especially when processing rendered pictures with fine gradients, this can become a very badly visible artifact. To counter this problem, we process the Levels and Contrast before scaling. Scaling down will trade resolution versus available number of shades and fixes this problem. As such it is important to begin with a much higher resolution than you will publish.
+
+### Suggestions for illustrations of above chapter
+- **Before:** Image before Levels. Already perfectly cropped and scaled. Focus is to show the Before and After effect
+- **Levels Before:** Snapshot of Levels Window before Adjustment
+- **Levels After:** Snapshot of Levels Window after Adjustment
+- **After:** Image after Levels. Already perfectly cropped and scaled. Focus is to show the Before and After effect
+
+## Adjust brightness and global contrast (Curves)
+
+## Adjust colors (Hue & Saturation)
+## Quality scale down (Gaussian Blur + Scale)
+## Sharpen for final size (Unsharp Mask)
+## Save as jpeg, optimize compression
 
 # Illustration Workflow
 - Change background color if needed {see details below}
@@ -65,7 +99,15 @@ Process in the order below for optimum results
 - Change image to indexed color. Optimize color depths
 - save as PNG
 
+# Motivation for Image Processing
+## Smaller File Sizes
+Nowadays Images easily are Megabytes. For the purpose to use them in an Article or within a Software, often the size of Kilobytes will do. Reduction in size of 1:100 are very easily possible. This means your drive will get full 100 x slower and your Article will download 100 x faster. 
 
+## Better Image Quality
+We will demonstrate lots of methods to increase the image quality, such as optimizing contrast, optimizing colors and optimizing sharpness. This will make your images look much better!
+
+## Better Story Telling
+We use pictures to tell a story. The better the picture tells the story, the less words we need to use in the accompanying Article. Skillful image processing does highlight the story elements and dim all distractions.
 
 # Gimp Image Processing
 
@@ -125,3 +167,4 @@ Some cameras such as most Sony models or the new Panasonic GX8 have Panorama sti
 
 ## Walk don't pan
 There is another way that produces good results with little effort. Don't shoot the standard way, which is panning your camera from the same vantage point when taking the photo series for the panorama. But walk in parallel to the subject when taking the pictures for the series. This way there is no perspective distortion to deal with. Choose a normal lens, such as 35 mm for APS-C. Then stitching can be done in GIMP very easily with little effort (due to lack of distortion).
+
