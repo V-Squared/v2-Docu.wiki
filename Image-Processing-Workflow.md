@@ -1,6 +1,5 @@
 *Step by Step Instructions to prepare Images for documentation*
 
-
 # Table of Contents
 - Types of Images
 - Image Processor
@@ -55,6 +54,10 @@ All our Articles are using a white background. We made this choice:
 3. **Faster Image Processing Workflow:** Creating images with high quality transparent background takes more time. We rather use this time to create more content for you.
 
 # Photo Workflow
+## Important Rules
+### Start with Uncompressed Images
+Make sure that the image you start with is stored uncompressed. If you begin with photos, shoot RAW and not JPG. If you make snapshots or do photo rendering, choose PNG or TIFF, do not choose JPG. Even if at the time of creating the image you can not see a quality difference, image processing steps such as Curves, Saturation or also saving in JPG will amplify the JPG artifacts.
+
 ## Overview
 Process in the order below for optimum results
 
@@ -84,12 +87,90 @@ Process in the order below for optimum results
 - **Levels After:** Snapshot of Levels Window after Adjustment
 - **After:** Image after Levels. Already perfectly cropped and scaled. Focus is to show the Before and After effect
 
-## Adjust brightness and global contrast (Curves)
+## Adjust tonal distribution and global contrast (Curves)
+### Tonal Distribution Adjustment
+Once in a while you get an image, that even after adjustments of Levels will just feel wrong in terms of Tonal Distribution. These problems are hard to put into words, but easy to see. So we whenever we come across such a problem, we will publish each problem in a series of three images: 
+
+1. Image that shows problem before Curves
+2. Curves that Fixes the Problem
+3.  Fixed Image
+
+### Basic Function of Curves Control Panel
+1. To open Curves: Menu►Colors►Curves
+2. By default the **Channel:** "Value" is selected. In this context Value means Brightness (**Tip** Same as the V and HSV means Brightness, but others call it HSB). 
+3. **Idea:** Visual representation of a Look up Table of 256 values. This is because you have 8 bits per Channel. On the bottom you have the Input, to the left you have the output. The gradients to each side show you which side is for the dark values, which side is for the bright values. 
+4. **Mapping of Input to Output:** If the output is exactly like the input, you will have a straight diagonal line. By changing the shape of this line, you will map different output to inputs. There are a few basic shapes, that will get you going. Once you get the idea, you will begin with the basic shapes and then go from there to tune according to what the image needs to be tuned
+
+### Basic shapes
+
+1. Add Contrast: S-Curve: Highlights up, Shadows down
+2. Remove Contrast: S-Curve: Highlights down, Shadows up
+3. Brighter Image: Mid Tones Up
+4. Darker Image: Mid Tones Down
+
+While you adjust the curve, look at the image and you will soon get a feeling of what to do. What is cool about this is that these are starting points. You can tweak it precisely to what the image need and you can combine the shape = functions to treat the image to precisely what it needs. E.g. you could increase contrast to highlights but reduce contrast in shadows.
+
+### Do not work with Brightness and Contrast Control Panel
+There is a Control Panel "Brightness and Contrast" in GIMP. It is very easy to use, but the results are ho hum. Instead when adjusting contrast with Curves you will need more time to develop the skill to do so, but the results are great. The reason is the greater control. Say you have an image that requires more contrast in the shadows, but no additional contrast in the highlights. Using curves you easily can do this, using the contrast slider, you can only choose to either blow out the highlights or the shadows.
+
+Also this adjustment will be shown with problem images, curves to fix it and fixed image
+
 
 ## Adjust colors (Hue & Saturation)
+### Open the Control Panel
+Menu►Colors►Hue-Saturation
+
+### General Saturation adjustment
+Most of time you simply need to adjust the Saturation to suit the image. It is common that they are either too flat or too colorful. A simple move of the slider will fix that
+
+### Fix local color problems
+Sometimes you get an image, where one color is too bleak or too intensive. If you are lucky, you can isolate that color by selecting one of the 6 primary colors and the adjust saturation. If this does not work, use the selection tool to only select the problematic area and then adjust the colors. This is especially a common problem in Photo realistic rendered images. 
+
+## Crop
+### Crop tool for Images with background
+1. **Crop Tool:** Use the crop tool to select what you want to keep of the Image. 
+2. **Adjust Position:** After you made the selection, you can fine tune the position of the 4 sides or 4 corners until it is precisely right. 
+3. **Autoshrink:** In the tool options you can use Auto Shrink to automatically shrink the selection to the size of the objects.
+4. **Zoom:** You can zoom in during cropping for pixel accurate crops. 
+5. **Aspect Ratio:** We sometimes require images in a fixed Aspect Ratio. We mostly use 16:9. You can fix the Aspect Ratio in the Tool Options of the Crop Tool. Sometimes you will have to add to the Canvas Size first to be able to crop in the desired aspect ratio.
+6. **Return:** Hit return key when done to execute the crop
+
+### Auto Crop
+1. **When to use:** When you have a solid color background
+2. **Call:** Menu►Image►Autocrop Image
+3. **Solve Problem:** If Autocrop does not work, most likely you will have some stray pixel that stops it. This is a common problem if you use JPG. Switching to use PNG will stop this from happening. Use the crop tool for a rough crop and try the Autocrop again
+
+
 ## Quality scale down (Gaussian Blur + Scale)
+See → "Quality Scaling in Gimp" in this Article
+
 ## Sharpen for final size (Unsharp Mask)
+1. Make sure your image scale is set to 100%
+2. Menu►Filters►Enhance►Unsharp Mask ...
+3. **Radius:** Set to 1 px
+4. **Threshold:** Set to 0
+5. **Amount:** Begin with 0.3, move in both direction until you find that the picture has enough sharpness, but you do not yet get too much sharpening halos
+
 ## Save as jpeg, optimize compression
+1. Make sure you have your image view set to 100% You will use it to judge image quality when adjusting JPG quality settings.
+2. Menu►File►Export As...
+3. Make sure the option "Select File Type (By Extension) is ticked
+4. You usually worked on a PNG, not change the file type to .jpg in the file name
+5. If you store your processed images in a separate folder, change folder now
+6. Press "Export Button"
+7. Options:
+   - **Show Preview in Image Window:** On. Use it to judge the image quality of the output when making balance decision, especially when adjusting the quality setting
+   - **Quality:** 80 is a good setting to start with. You may need to save the picture, than load it and see both file size and image quality to choose the best balance between file size and quality
+   - **Optimize:** On
+   - **Progressive:** On
+   - **Use Quality Settings from Original Image:** off
+
+   - **DCT Method:** Floating-Point
+   - **Sub Sampling:** If no degradation, use 4:2:2, otherwise 4:4:4 
+   - **Save EXIF data:** Off
+   - **Use restart markers:** off
+  - **Save:** Press the Export Button
+8. **Check:** to be sure, check file size and quality on the save file 
 
 # Illustration Workflow
 - Change background color if needed {see details below}
@@ -112,6 +193,7 @@ We use pictures to tell a story. The better the picture tells the story, the les
 # Gimp Image Processing
 
 ## Remove Background
+### Select and delete
 - If you need to correct perspective, do this first, otherwise your saved path will not line up
 - Menu►Layer►Transparency►Add Alpha Channel
 - Select the “Fuzzy Select Tool” aka Magic Wand in Photoshop Speak
@@ -124,6 +206,9 @@ Zoom in and scroll around to check quality of selection
 - press delete key to delete the background
 - Menu►Select►None to deselect the selection
 - Scroll around the edges at 100% to see if anything is wrong. If so, repeat the steps, but with corrective measures
+
+### Color to Alpha
+If the background is all one color, use the function: Menu►Transparency►Color to Alpha... Sometimes it makes sense to combine the two methods. If possible use Color to Alpha for best results.
 
 ### Reference
 - [Gimp Forums►Color Removal and changes ...](http://gimpforums.com/thread-background-removal-and-color-changes-on-text-and-logos) excellent tutorial!
