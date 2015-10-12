@@ -37,14 +37,6 @@ Image Processing challenges:
 # Image Processor
 We use GIMP. As for why → [V²►v2-Docu►Image Processor Choices](https://github.com/V-Squared/v2-Docu/wiki/Image-Processor-Choices)
 
-# Size Standards
-| Name |       Use       |    Size    |
-|-----:|:---------------:|:----------:|
-|  90p | Small Thumbnail |  160 x 90  |
-| 180p |    Thumbnail    |  320 x 180 |
-| 360p |  Standard Size  |  640 x 360 |
-| 720p |     Big Size    | 1280 x 720 |
-
 # Defaults for Village Image Workflow
 ## White Background
 All our Articles are using a white background. We made this choice:
@@ -214,6 +206,14 @@ If the background is all one color, use the function: Menu►Transparency►Colo
 - [Gimp Forums►Color Removal and changes ...](http://gimpforums.com/thread-background-removal-and-color-changes-on-text-and-logos) excellent tutorial!
 
 ## Quality Scaling in Gimp
+## Size Standards
+| Name |       Use       |    Size    |
+|-----:|:---------------:|:----------:|
+|  90p | Small Thumbnail |  160 x 90  |
+| 180p |    Thumbnail    |  320 x 180 |
+| 360p |  Standard Size  |  640 x 360 |
+| 720p |     Big Size    | 1280 x 720 |
+
 ### Blur prior to scaling down
 For high quality scaling down results you have to apply a Gaussian Blur prior to scaling down. The blur diameter in pixel need to match the scaling down factor. Say you want to scale down from 720p to 180p. You scale factor is 4:1. So you blur diameter is 4 px. Would you scale down 720p to 90p your blur diameter is 720 / 90 = 8:1 → 8px. However, in Gimp you need to enter the blur radius, which is the diameter / 2. 
 
@@ -252,4 +252,3 @@ Some cameras such as most Sony models or the new Panasonic GX8 have Panorama sti
 
 ## Walk don't pan
 There is another way that produces good results with little effort. Don't shoot the standard way, which is panning your camera from the same vantage point when taking the photo series for the panorama. But walk in parallel to the subject when taking the pictures for the series. This way there is no perspective distortion to deal with. Choose a normal lens, such as 35 mm for APS-C. Then stitching can be done in GIMP very easily with little effort (due to lack of distortion).
-
