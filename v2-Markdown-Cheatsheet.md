@@ -1,6 +1,7 @@
 # Align an Image relative to base line if text
 - http://www.w3schools.com/tags/att_img_align.asp
-This is <img src="http://exmoorpet.com/wp-content/uploads/2012/08/cat.png" align="bottom"> test
+
+Aligned to <img src="http://exmoorpet.com/wp-content/uploads/2012/08/cat.png" align="middle"> middle.
 
 # Paragraph Alignment
 A paragraph is left aligned by default
