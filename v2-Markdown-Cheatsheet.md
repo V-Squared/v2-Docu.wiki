@@ -12,6 +12,7 @@
    - [Paragraph Alignment](#paragraph-alignment)
    - [Image alignment](#image-alignment)
    - [Heading with Static References](#head-static-ref)
+- [Documenting Hidden Features](#hidden-features)
 - [Reference](#reference)
 ```
 
@@ -112,6 +113,9 @@ This is done like so:
 ```
 
 Now you can rename your heading yet all links referencing to it remain intact.
+
+
+
 
 
 # Documenting Hidden Features <a name="hidden-features">
