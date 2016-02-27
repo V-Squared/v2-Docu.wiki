@@ -198,5 +198,6 @@ They can't be added directly but you can add an image with a link to the video.
 # Reference <a name="reference">
 - [GitHub►Introduction to Markdown](https://guides.github.com/features/mastering-markdown/)
 - [GitHub►Help►Writing on GitHub](https://help.github.com/categories/writing-on-github/)
+- [Another Markdown Cheatsheet](https://github.com/gitlabhq/gitlabhq/blob/master/doc/markdown/markdown.md)
 - [StackEdit](https://stackedit.io/editor) Great in-browser Markdown editor with automatic Table of Content creation
 - [Example of a good looking layout that we can do in Markdown](http://www.pentaxforums.com/articles/pentax-news/pentax-k-1-officially-announced.html)
