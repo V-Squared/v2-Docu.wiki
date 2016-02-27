@@ -164,7 +164,35 @@ Some text to show that the reference links can follow later.
 ## YouTube Videos
 They can't be added directly but you can add an image with a link to the video.
 
-## Great 
+## Great Custom Side Bar
+- [Example of a Great Custom Side Bar](https://github.com/gnab/remark/wiki)
+
+```markdown
+* [[Home]]
+  * [[Getting started|Home#getting-started]]
+  * [[How it works|Home#how-it-works]]
+* [[Formatting]]
+  * [[Alignment|Formatting#alignment]]
+  * [[Images|Formatting#images]]
+* [[Markdown]]
+  * [[Slide Separators|Markdown#slide-separators]]
+  * [[Slide Notes|Markdown#slide-notes]]
+  * [[Slide Properties|Markdown#slide-properties]]
+    * [[name|Markdown#name]]
+    * [[class|Markdown#class]]
+    * [[background-image|Markdown#background-image]]
+    * [[count|Markdown#count]]
+    * [[template|Markdown#template]]
+    * [[layout|Markdown#layout]]
+  * [[Content Classes|Markdown#content-classes]]
+  * [[Syntax Highlighting|Markdown#syntax-highlighting]]
+* [[Configuration]]
+  * [[API|Configuration#api]]
+* [[Using with Jekyll]]
+* [[Integration with external libraries and tools]]
+* [[Contributing]]
+  * [[Building|Contributing#building]]
+```
 
 
 # Reference <a name="reference">
