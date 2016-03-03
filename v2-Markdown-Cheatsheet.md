@@ -174,6 +174,10 @@ Inline-style:
 Reference-style: 
 ![alt text][logo]
 
+Image with Link
+[![alt text][logo]](https://github.com/)
+Note that the link can be an heading in the document or a reference style link too!
+
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
 ```markdown
@@ -184,6 +188,10 @@ Inline-style:
 
 Reference-style: 
 ![alt text][logo]
+
+Image with Link
+[![alt text][logo]](https://github.com/)
+Note that the link can be an heading in the document or a reference style link too!
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 ```
