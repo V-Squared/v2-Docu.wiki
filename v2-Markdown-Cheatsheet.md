@@ -100,7 +100,7 @@ An Image is left aligned by default in markdown
 ```
   
 
-# Heading with Static References <a name="head-static-ref">
+# Heading with Static References <a name="head-static-ref"></a>
 ## Dynamic Generated References and their problem
 GitHub generates automatically an ID for every heading. You can link to it. Very few words. Very legible in Markdown source. Only problem is that when you reword your heading you will break all links referencing to it. This is very bad and happens very frequently in a document maintained over a long time with many editors.
 
@@ -109,7 +109,7 @@ By adding a developer made static reference to the heading the problem is solved
 This is done like so:
 
 ```markdown
-# Heading with Static References <a name="head-static-ref">
+# Heading with Static References <a name="head-static-ref"></a>
 ```
 
 Now you can rename your heading yet all links referencing to it remain intact.
